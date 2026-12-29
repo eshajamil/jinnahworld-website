@@ -1,0 +1,18 @@
+{
+  "name": "Build for Quaid \u2014 Quaid-e-Azam Muhammad Ali Jinnah",
+  "short_name": "Build for Quaid",
+  "description": "Biography, timeline, speeches, vision, gallery, quiz and sources about Quaid-e-Azam.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#06301f",
+  "theme_color": "#06301f",
+  "icons": [
+    {
+      "src": "/assets/jinnah-portrait.jpg",
+      "sizes": "650x853",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
